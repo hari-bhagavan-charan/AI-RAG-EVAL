@@ -1,0 +1,12 @@
+﻿__pycache__/
+.pytest_cache/
+.venv/
+.hypothesis/
+dist/
+build/
+.coverage
+*.pyc
+.git
+evals/
+tests/
+docs/

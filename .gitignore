@@ -1,0 +1,36 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.cache/
+dist/
+build/
+*.egg-info/
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage*
+!.coveragerc
+dist/
+build/
+evals/latest.json
+evals/reports/
+evals/results_run01.jsonl
+evals/results_summary.json
+evals/chunk_size_sweep.json
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+coverage.xml
+.hypothesis/
